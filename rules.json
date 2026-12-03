@@ -1,0 +1,169 @@
+[
+ {
+  "title": "The Korean alphabet",
+  "points": [
+   {
+    "text": "Hangul was created by King Sejong in 1443 and proclaimed in 1446, but it became the official script for laws and government documents only in 1894.",
+    "examples": []
+   },
+   {
+    "text": "The alphabet has 24 basic letters:",
+    "examples": [
+     {
+      "label": "14 consonants",
+      "korean": "ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ",
+      "pronunciation": "",
+      "romanisation": "",
+      "syllables": ""
+     },
+     {
+      "label": "10 vowels",
+      "korean": "ㅏ ㅑ ㅓ ㅕ ㅗ ㅛ ㅜ ㅠ ㅡ ㅣ",
+      "pronunciation": "",
+      "romanisation": "",
+      "syllables": ""
+     }
+    ]
+   },
+   {
+    "text": "16 more letters are made by combining these:",
+    "examples": [
+     {
+      "label": "5 double consonants",
+      "korean": "ㄲ ㄸ ㅃ ㅆ ㅉ",
+      "pronunciation": "",
+      "romanisation": "",
+      "syllables": ""
+     },
+     {
+      "label": "11 compound vowels",
+      "korean": "ㅐ ㅒ ㅔ ㅖ ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ",
+      "pronunciation": "",
+      "romanisation": "",
+      "syllables": ""
+     }
+    ]
+   }
+  ],
+  "source": [
+   "https://www.korean.go.kr/hangeul/principle/001.html",
+   "https://theme.archives.go.kr/next/koreaOfRecord/hangul.do",
+   "https://theme.archives.go.kr/next/hangeulPolicy/chronology.do"
+  ]
+ },
+ {
+  "title": "Letters are written in blocks",
+  "points": [
+   {
+    "text": "Consonant and vowel letters are put together into one block for each syllable.",
+    "examples": [
+     {
+      "korean": "가 (ㄱ + ㅏ)",
+      "pronunciation": "가 (ㄱ + ㅏ)",
+      "romanisation": "ga",
+      "syllables": "ga"
+     }
+    ]
+   },
+   {
+    "text": "A block has up to three places: first consonant, vowel, and a final consonant at the bottom.",
+    "examples": [
+     {
+      "korean": "안 (ㅇ + ㅏ + ㄴ)",
+      "pronunciation": "안 (ㅇ + ㅏ + ㄴ)",
+      "romanisation": "an",
+      "syllables": "an"
+     }
+    ]
+   }
+  ],
+  "source": [
+   "https://www.korean.go.kr/hangeul/principle/001.html",
+   "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EB%B0%9B%EC%B9%A8"
+  ]
+ },
+ {
+  "title": "A block always starts with a consonant",
+  "points": [
+   {
+    "text": "The first place is always a consonant.",
+    "examples": []
+   },
+   {
+    "text": "ㅇ at the start of a block has no sound. It fills the place when the syllable begins with a vowel sound.",
+    "examples": [
+     {
+      "korean": "아",
+      "pronunciation": "아",
+      "romanisation": "a",
+      "syllables": "a"
+     },
+     {
+      "korean": "우유",
+      "pronunciation": "우유",
+      "romanisation": "uyu",
+      "syllables": "uyu"
+     }
+    ]
+   }
+  ],
+  "source": "https://www.korean.go.kr/hangeul/principle/001.html"
+ },
+ {
+  "title": "Block types",
+  "points": [
+   {
+    "text": "Consonant with the vowel to its right: ㅏ ㅑ ㅓ ㅕ ㅣ",
+    "block": "right",
+    "examples": [
+     {
+      "korean": "나",
+      "pronunciation": "나",
+      "romanisation": "na",
+      "syllables": "na"
+     }
+    ]
+   },
+   {
+    "text": "Consonant with the vowel below it: ㅗ ㅛ ㅜ ㅠ ㅡ",
+    "block": "below",
+    "examples": [
+     {
+      "korean": "고",
+      "pronunciation": "고",
+      "romanisation": "go",
+      "syllables": "go"
+     }
+    ]
+   },
+   {
+    "text": "Consonant and vowel side by side, final consonant below",
+    "block": "right-final",
+    "examples": [
+     {
+      "korean": "안",
+      "pronunciation": "안",
+      "romanisation": "an",
+      "syllables": "an"
+     }
+    ]
+   },
+   {
+    "text": "Consonant, vowel below, final consonant at the bottom",
+    "block": "below-final",
+    "examples": [
+     {
+      "korean": "문",
+      "pronunciation": "문",
+      "romanisation": "mun",
+      "syllables": "mun"
+     }
+    ]
+   }
+  ],
+  "source": [
+   "https://ko.wikisource.org/wiki/%ED%95%B4%EC%84%9D:%ED%9B%88%EB%AF%BC%EC%A0%95%EC%9D%8C",
+   "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EB%B0%9B%EC%B9%A8"
+  ]
+ }
+]

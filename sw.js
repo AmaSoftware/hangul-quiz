@@ -2,8 +2,8 @@
 // Serves the saved copy straight away (works offline) and refreshes the
 // saved copy in the background whenever the phone is online, so an edited
 // characters.csv or index.html shows up on the next launch.
-var CACHE = 'hangul-quiz-v1';
-var FILES = ['./', 'index.html', 'characters.csv', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+var CACHE = 'hangul-quiz-v2';
+var FILES = ['./', 'index.html', 'characters.csv', 'rules.json', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
