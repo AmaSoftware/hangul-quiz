@@ -44,11 +44,6 @@
      }
     ]
    }
-  ],
-  "source": [
-   "https://www.korean.go.kr/hangeul/principle/001.html",
-   "https://theme.archives.go.kr/next/koreaOfRecord/hangul.do",
-   "https://theme.archives.go.kr/next/hangeulPolicy/chronology.do"
   ]
  },
  {
@@ -76,10 +71,6 @@
      }
     ]
    }
-  ],
-  "source": [
-   "https://www.korean.go.kr/hangeul/principle/001.html",
-   "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EB%B0%9B%EC%B9%A8"
   ]
  },
  {
@@ -106,8 +97,7 @@
      }
     ]
    }
-  ],
-  "source": "https://www.korean.go.kr/hangeul/principle/001.html"
+  ]
  },
  {
   "title": "Block types",
@@ -160,10 +150,6 @@
      }
     ]
    }
-  ],
-  "source": [
-   "https://ko.wikisource.org/wiki/%ED%95%B4%EC%84%9D:%ED%9B%88%EB%AF%BC%EC%A0%95%EC%9D%8C",
-   "https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%EB%B0%9B%EC%B9%A8"
   ]
  }
 ]
