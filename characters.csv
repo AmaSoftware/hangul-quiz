@@ -25,28 +25,27 @@ Character,Polish reading,Romanisation,Type
 ㅗ,oo,o,Vowel
 ㅛ,joo,yo,Vowel
 ㅜ,u,u,Vowel
-ㅠ,ju,yu,Vowel
 ㅡ,y,eu,Vowel
 ㅣ,i,i,Vowel
-ㅐ,e,ae,Compound vowel
-ㅒ,je,yae,Compound vowel
+ㅐ,e,e,Compound vowel
 ㅔ,e,e,Compound vowel
-ㅖ,je,ye,Compound vowel
+ㅢ,yi / i,ui,Compound vowel
 ㅘ,ła,wa,Compound vowel
-ㅙ,łe,wae,Compound vowel
-ㅚ,łe,oe,Compound vowel
-ㅝ,ło,wo,Compound vowel
+ㅚ,łe,we,Compound vowel
+ㅙ,łe,we,Compound vowel
 ㅞ,łe,we,Compound vowel
 ㅟ,łi,wi,Compound vowel
-ㅢ,yi / i,ui,Compound vowel
-가,,ga,Syllable
+ㅝ,ło,wo,Compound vowel
+ㅒ,je,yae,Compound vowel
+ㅖ,je,ye,Compound vowel
+가,ga,ga,Syllable
 갸,gja,gya,Syllable
 거,gaa,geo,Syllable
 겨,gjaa,gyeo,Syllable
 고,goo,go,Syllable
 교,gjoo,gyo,Syllable
-구,,gu,Syllable
-규,gjuu,gyu,Syllable
+구,gu,gu,Syllable
+츄,czju,chyu,Syllable
 그,gyy,geu,Syllable
 기,,gi,Syllable
 나,,na,Syllable
@@ -56,87 +55,88 @@ Character,Polish reading,Romanisation,Type
 노,noo,no,Syllable
 뇨,njoo,nyo,Syllable
 누,nuu,nu,Syllable
-뉴,njuu,nyu,Syllable
+듀,dju,dyu,Syllable
 느,nyy,neu,Syllable
 니,,ni,Syllable
 다,,da,Syllable
-댜,,dya,Syllable
+댜,dja,dya,Syllable
 더,,deo,Syllable
 뎌,,dyeo,Syllable
 도,,do,Syllable
-됴,,dyo,Syllable
+됴,djo,dyo,Syllable
 두,,du,Syllable
-듀,,dyu,Syllable
+규,gjuu,gyu,Syllable
 드,,deu,Syllable
 디,,di,Syllable
 라,,ra,Syllable
-랴,,rya,Syllable
+랴,rja,rya,Syllable
 러,,reo,Syllable
 려,,ryeo,Syllable
 로,,ro,Syllable
-료,,ryo,Syllable
+료,rjo,ryo,Syllable
 루,,ru,Syllable
-류,,ryu,Syllable
+휴,hju,hyu,Syllable
 르,,reu,Syllable
 리,,ri,Syllable
 마,,ma,Syllable
-먀,,mya,Syllable
+먀,mja,mya,Syllable
 머,,meo,Syllable
 며,,myeo,Syllable
 모,,mo,Syllable
-묘,,myo,Syllable
+묘,mjo,myo,Syllable
 무,,mu,Syllable
-뮤,,myu,Syllable
+쥬,dzju,jyu,Syllable
 므,,meu,Syllable
 미,,mi,Syllable
 바,,ba,Syllable
-뱌,,bya,Syllable
+뱌,bja,bya,Syllable
 버,,beo,Syllable
 벼,,byeo,Syllable
 보,,bo,Syllable
-뵤,,byo,Syllable
+뵤,bjo,byo,Syllable
 부,,bu,Syllable
-뷰,,byu,Syllable
+뷰,bju,byu,Syllable
+큐,kjuu,kʰyu,Syllable
 브,,beu,Syllable
 비,,bi,Syllable
 사,,sa,Syllable
-샤,,sya,Syllable
+샤,sja,sya,Syllable
 서,,seo,Syllable
 셔,,syeo,Syllable
 소,,so,Syllable
-쇼,,syo,Syllable
+쇼,sjo,syo,Syllable
 수,,su,Syllable
-슈,,syu,Syllable
+뮤,mju,myu,Syllable
 스,,seu,Syllable
 시,,si,Syllable
 아,,a,Syllable
-야,,ya,Syllable
+야,ja,ya,Syllable
 어,,eo,Syllable
 여,,yeo,Syllable
 오,,o,Syllable
-요,,yo,Syllable
+요,jo,yo,Syllable
 우,,u,Syllable
-유,,yu,Syllable
+뉴,njuu,nyu,Syllable
 으,,eu,Syllable
 이,,i,Syllable
 자,,ja,Syllable
-쟈,,jya,Syllable
+쟈,dzja,jya,Syllable
 저,,jeo,Syllable
 져,,jyeo,Syllable
 조,,jo,Syllable
-죠,,jyo,Syllable
+죠,dzjo,jyo,Syllable
 주,,ju,Syllable
-쥬,,jyu,Syllable
+퓨,pju,pyu,Syllable
 즈,,jeu,Syllable
 지,,ji,Syllable
 차,,cha,Syllable
-챠,,chya,Syllable
+챠,czja,chya,Syllable
 처,,cheo,Syllable
 쳐,,chyeo,Syllable
 초,,cho,Syllable
-쵸,,chyo,Syllable
+쵸,czjo,chyo,Syllable
 추,,chu,Syllable
-츄,,chyu,Syllable
+류,rju,ryu,Syllable
 츠,,cheu,Syllable
 치,,chi,Syllable
 카,,kʰa,Syllable
@@ -144,38 +144,38 @@ Character,Polish reading,Romanisation,Type
 커,,kʰeo,Syllable
 켜,kjoo,kʰyeo,Syllable
 코,koo,kʰo,Syllable
-쿄,kjoo,kʰyo,Syllable
+쿄,khjo,kʰyo,Syllable
 쿠,kuu,kʰu,Syllable
-큐,kjuu,kʰyu,Syllable
+슈,sju,syu,Syllable
 크,kyy,kʰeu,Syllable
 키,,kʰi,Syllable
 타,,ta,Syllable
-탸,,tya,Syllable
+탸,tja,tya,Syllable
 터,,teo,Syllable
 텨,,tyeo,Syllable
 토,,to,Syllable
-툐,,tyo,Syllable
+툐,tjo,tyo,Syllable
 투,,tu,Syllable
-튜,,tyu,Syllable
+튜,tju,tyu,Syllable
 트,,teu,Syllable
 티,,ti,Syllable
 파,,pa,Syllable
-퍄,,pya,Syllable
+퍄,pja,pya,Syllable
 퍼,,peo,Syllable
 펴,,pyeo,Syllable
 포,,po,Syllable
-표,,pyo,Syllable
+표,pjo,pyo,Syllable
 푸,,pu,Syllable
-퓨,,pyu,Syllable
+ㅠ,ju,yu,Vowel
 프,,peu,Syllable
 피,,pi,Syllable
 하,,ha,Syllable
-햐,hjaa,hya,Syllable
+햐,hja,hya,Syllable
 허,ha,heo,Syllable
 혀,hja,hyeo,Syllable
 호,hoo,ho,Syllable
 효,hjoo,hyo,Syllable
 후,huu,hu,Syllable
-휴,hjuu,hyu,Syllable
+유,ju,yu,Syllable
 흐,hy,heu,Syllable
 히,,hi,Syllable
