@@ -62,7 +62,7 @@ h1{margin:0;font-size:28px;font-weight:700}
 .face[hidden]{display:none}
 .face .ko{font-size:44px;font-weight:700;line-height:1.2;word-break:keep-all;overflow-wrap:anywhere}
 .face .en{font-size:19px;font-weight:600}
-.face .pl{font-size:17px;color:var(--muted)}
+.face .pl{font-size:17px;color:var(--muted);white-space:pre-line;text-align:left}
 .face .rom{font-size:30px;font-weight:700;color:var(--accent);overflow-wrap:anywhere}
 .face .rom .w{white-space:nowrap}
 .rules{display:flex;flex-direction:column;gap:14px}
@@ -141,19 +141,19 @@ h2{margin:0;font-size:28px;font-weight:700}
 .trow .ph .r{display:block;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
 .trow .ph .r .w{white-space:nowrap}
 .num{text-align:right;font-size:15px}
-/* Dataset view: the Statistics table look with three columns: Korean | Romanisation | Polish reading. */
-#dsTable .trow{grid-template-columns:56px minmax(0,1fr) minmax(0,1fr)}
+/* Dataset view: the Statistics table look with three columns: Korean | Romanisation | Pronunciation.
+   The Pronunciation cell keeps its line breaks (beginning, middle, end). */
+#dsTable .trow{grid-template-columns:56px minmax(0,1fr) minmax(0,1.5fr)}
 #dsTable .trow .ko{font-size:18px;font-weight:700;line-height:1.35}
-#dsTable .trow span{min-width:0;overflow-wrap:anywhere}
+#dsTable .trow span{min-width:0;overflow-wrap:anywhere;white-space:pre-line}
 .low{color:var(--bad);font-weight:700}
 /* Quiz question view, as in Hangul Quiz's quiz screen. Options in two columns, each with the
-   romanisation and, under it, the Polish reading in brackets; the card uses .qword, as the Test question. */
+   romanisation only; the card uses .qword, as the Test question. */
 #choiceRun .bar .fill{transition:width .2s}
 #choiceRun .qword{flex-direction:column;gap:10px}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .opt{min-height:68px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px;color:var(--ink)}
 .opt b{font-size:19px;font-weight:600}
-.opt span{font-size:14px;color:var(--muted)}
 .opt.ok{border:2px solid var(--ok);background:var(--ok-soft)}.opt.ok b{color:var(--ok)}
 .opt.bad{border:2px solid var(--bad);background:var(--bad-soft)}.opt.bad b{color:var(--bad)}
 .tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);
@@ -573,14 +573,14 @@ h2{margin:0;font-size:28px;font-weight:700}
     if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
     return rows;
   }
-  // Reads characters.csv (Character, Polish reading, Romanisation, Type) into the word shape
+  // Reads characters.csv (Character, Pronunciation, Romanisation, Type) into the word shape
   // {ko, pron, rom, syl, en, pl, cat}: ko = Character, rom and syl = Romanisation as written,
-  // pl = Polish reading, cat = Type ("Other" when empty), en and pron empty. Skips rows with an
+  // pl = Pronunciation (may hold several lines), cat = Type ("Other" when empty), en and pron empty. Skips rows with an
   // empty Character or Romanisation cell and repeated Characters.
   function toWords(rows) {
     var head = (rows[0] || []).map(function (h) { return h.trim().toLowerCase(); });
     function col(name) { return head.indexOf(name); }
-    var iK = col('character'), iR = col('romanisation'), iL = col('polish reading'), iC = col('type');
+    var iK = col('character'), iR = col('romanisation'), iL = col('pronunciation'), iC = col('type');
     if (iK < 0 || iR < 0) throw new Error('characters.csv needs the columns Character and Romanisation.');
     function cell(r, i) { return i >= 0 ? (r[i] || '').trim() : ''; }
     var seen = {}, out = [];
@@ -622,9 +622,9 @@ h2{margin:0;font-size:28px;font-weight:700}
     var w = deck[pos];
     $('learnCounter').textContent = (pos + 1) + ' / ' + deck.length;
     all('#learnCard [data-field]').forEach(function (el) { el.textContent = w[el.dataset.field]; });
-    // The back shows the romanisation as written and, under it, the Polish reading in brackets
-    // when there is one (as Hangul Quiz's options showed it).
-    $('learnPl').textContent = w.pl ? '(' + w.pl + ')' : '';
+    // The back shows the romanisation as written and, under it, the pronunciation when
+    // there is one, with its line breaks (beginning, middle, end).
+    $('learnPl').textContent = w.pl;
     $('learnPl').hidden = !w.pl;
     $('learnFront').hidden = false;
     $('learnBack').hidden = true;
@@ -687,7 +687,7 @@ h2{margin:0;font-size:28px;font-weight:700}
   }
   var LABELS = { correct: 'Correct', wrong: 'Wrong' };
   // After the answer: lock the answer box and Next, then show Correct or Wrong in colour with
-  // the romanisation as written in characters.csv, as one text. No English or Polish.
+  // the romanisation as written in characters.csv, as one text. No English or pronunciation.
   function showFeedback() {
     var w = questions[qpos], rv = $('quizFeedback');
     $('quizAnswer').readOnly = true;
@@ -907,7 +907,7 @@ h2{margin:0;font-size:28px;font-weight:700}
     $('chWord').textContent = q.ko;
     $('chCat').textContent = q.cat;
     $('chOpts').innerHTML = chSession.opts.map(function (o, k) {
-      return '<button type="button" class="opt" data-k="' + k + '"><b>' + esc(o.rom) + '</b>' + (o.pl ? '<span>(' + esc(o.pl) + ')</span>' : '') + '</button>';
+      return '<button type="button" class="opt" data-k="' + k + '"><b>' + esc(o.rom) + '</b>' + '</button>';
     }).join('');
   }
   // Answer, as Hangul Quiz's option click handler: one tap per question. The answer goes to
@@ -1208,7 +1208,7 @@ h2{margin:0;font-size:28px;font-weight:700}
     var head = document.createElement('div');
     head.className = 'trow thead';
     head.setAttribute('role', 'row');
-    ['Korean', 'Romanisation', 'Polish reading'].forEach(function (h) { head.appendChild(cellEl('columnheader', h)); });
+    ['Korean', 'Romanisation', 'Pronunciation'].forEach(function (h) { head.appendChild(cellEl('columnheader', h)); });
     t.appendChild(head);
     words.forEach(function (w) {
       var row = document.createElement('div');

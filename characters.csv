@@ -1,26 +1,54 @@
-Character,Polish reading,Romanisation,Type
-ㄱ,,g/k,Consonant
-ㄴ,,n,Consonant
-ㄷ,,d/t,Consonant
-ㄹ,,r/l,Consonant
-ㅁ,,m,Consonant
-ㅂ,,b/p,Consonant
-ㅅ,,s,Consonant
-ㅇ,,silent / ng,Consonant
-ㅈ,dz,j,Consonant
-ㅊ,cz,ch,Consonant
-ㅋ,kh,kʰ,Consonant
-ㅌ,,t,Consonant
-ㅍ,,p,Consonant
-ㅎ,,h,Consonant
-ㄲ,,kk,Double consonant
-ㄸ,,tt,Double consonant
-ㅃ,,pp,Double consonant
-ㅆ,,ss,Double consonant
-ㅉ,,jj,Double consonant
-ㅏ,ah,a,Vowel
+Character,Pronunciation,Romanisation,Type
+ㄱ,"beginning: soft k
+middle: g
+end: k",g/k,Consonant
+ㄴ,n,n,Consonant
+ㄷ,"beginning: soft t
+middle: d
+end: t",d/t,Consonant
+ㄹ,"beginning: l
+middle: r
+end: l",r/l,Consonant
+ㅁ,m,m,Consonant
+ㅂ,"beginning: soft p
+middle: b
+end: p",b/p,Consonant
+ㅅ,"beginning: s
+middle: s
+end: t",s,Consonant
+ㅇ,"beginning: silent
+middle: silent
+end: ng",silent / ng,Consonant
+ㅈ,"beginning: cz
+middle: dż
+end: t",j,Consonant
+ㅊ,"beginning: ć
+middle: ć
+end: t",ch,Consonant
+ㅋ,"beginning: kh
+middle: kh
+end: k",kʰ,Consonant
+ㅌ,"beginning: th
+middle: th
+end: t",t,Consonant
+ㅍ,"beginning: ph
+middle: ph
+end: p",p,Consonant
+ㅎ,"beginning: h
+middle: weak h
+end: t",h,Consonant
+ㄲ,"beginning: kk
+middle: kk
+end: k",kk,Double consonant
+ㄸ,tt,tt,Double consonant
+ㅃ,pp,pp,Double consonant
+ㅆ,"beginning: ss
+middle: ss
+end: t",ss,Double consonant
+ㅉ,czcz,jj,Double consonant
+ㅏ,a,a,Vowel
 ㅑ,ja,ya,Vowel
-ㅓ,oh,eo,Vowel
+ㅓ,o,eo,Vowel
 ㅕ,jo,yeo,Vowel
 ㅗ,oo,o,Vowel
 ㅛ,joo,yo,Vowel
@@ -29,7 +57,8 @@ Character,Polish reading,Romanisation,Type
 ㅣ,i,i,Vowel
 ㅐ,e,e,Compound vowel
 ㅔ,e,e,Compound vowel
-ㅢ,yi / i,ui,Compound vowel
+ㅢ,"beginning: yi
+middle: i",ui,Compound vowel
 ㅘ,ła,wa,Compound vowel
 ㅚ,łe,we,Compound vowel
 ㅙ,łe,we,Compound vowel
@@ -38,144 +67,194 @@ Character,Polish reading,Romanisation,Type
 ㅝ,ło,wo,Compound vowel
 ㅒ,je,yae,Compound vowel
 ㅖ,je,ye,Compound vowel
-가,ga,ga,Syllable
-갸,gja,gya,Syllable
-거,gaa,geo,Syllable
-겨,gjaa,gyeo,Syllable
-고,goo,go,Syllable
-교,gjoo,gyo,Syllable
-구,gu,gu,Syllable
-츄,czju,chyu,Syllable
-그,gyy,geu,Syllable
-기,,gi,Syllable
-나,,na,Syllable
+가,"beginning: ka
+middle: ga",ga,Syllable
+갸,"beginning: kja
+middle: gja",gya,Syllable
+거,"beginning: ko
+middle: go",geo,Syllable
+겨,"beginning: kjo
+middle: gjo",gyeo,Syllable
+고,"beginning: koo
+middle: goo",go,Syllable
+교,"beginning: kjoo
+middle: gjoo",gyo,Syllable
+구,"beginning: ku
+middle: gu",gu,Syllable
+츄,ciu,chyu,Syllable
+그,"beginning: ky
+middle: gy",geu,Syllable
+기,"beginning: ki
+middle: gi",gi,Syllable
+나,na,na,Syllable
 냐,nja,nya,Syllable
-너,,neo,Syllable
-녀,,nyeo,Syllable
+너,no,neo,Syllable
+녀,njo,nyeo,Syllable
 노,noo,no,Syllable
 뇨,njoo,nyo,Syllable
-누,nuu,nu,Syllable
-듀,dju,dyu,Syllable
-느,nyy,neu,Syllable
-니,,ni,Syllable
-다,,da,Syllable
-댜,dja,dya,Syllable
-더,,deo,Syllable
-뎌,,dyeo,Syllable
-도,,do,Syllable
-됴,djo,dyo,Syllable
-두,,du,Syllable
-규,gjuu,gyu,Syllable
-드,,deu,Syllable
-디,,di,Syllable
-라,,ra,Syllable
-랴,rja,rya,Syllable
-러,,reo,Syllable
-려,,ryeo,Syllable
-로,,ro,Syllable
-료,rjo,ryo,Syllable
-루,,ru,Syllable
+누,nu,nu,Syllable
+듀,"beginning: tju
+middle: dju",dyu,Syllable
+느,ny,neu,Syllable
+니,ni,ni,Syllable
+다,"beginning: ta
+middle: da",da,Syllable
+댜,"beginning: tja
+middle: dja",dya,Syllable
+더,"beginning: to
+middle: do",deo,Syllable
+뎌,"beginning: tjo
+middle: djo",dyeo,Syllable
+도,"beginning: too
+middle: doo",do,Syllable
+됴,"beginning: tjoo
+middle: djoo",dyo,Syllable
+두,"beginning: tu
+middle: du",du,Syllable
+규,"beginning: kju
+middle: gju",gyu,Syllable
+드,"beginning: ty
+middle: dy",deu,Syllable
+디,"beginning: ti
+middle: di",di,Syllable
+라,"beginning: la
+middle: ra",ra,Syllable
+랴,"beginning: lja
+middle: rja",rya,Syllable
+러,"beginning: lo
+middle: ro",reo,Syllable
+려,"beginning: ljo
+middle: rjo",ryeo,Syllable
+로,"beginning: loo
+middle: roo",ro,Syllable
+료,"beginning: ljoo
+middle: rjoo",ryo,Syllable
+루,"beginning: lu
+middle: ru",ru,Syllable
 휴,hju,hyu,Syllable
-르,,reu,Syllable
-리,,ri,Syllable
-마,,ma,Syllable
+르,"beginning: ly
+middle: ry",reu,Syllable
+리,"beginning: li
+middle: ri",ri,Syllable
+마,ma,ma,Syllable
 먀,mja,mya,Syllable
-머,,meo,Syllable
-며,,myeo,Syllable
-모,,mo,Syllable
-묘,mjo,myo,Syllable
-무,,mu,Syllable
-쥬,dzju,jyu,Syllable
-므,,meu,Syllable
-미,,mi,Syllable
-바,,ba,Syllable
-뱌,bja,bya,Syllable
-버,,beo,Syllable
-벼,,byeo,Syllable
-보,,bo,Syllable
-뵤,bjo,byo,Syllable
-부,,bu,Syllable
-뷰,bju,byu,Syllable
-큐,kjuu,kʰyu,Syllable
-브,,beu,Syllable
-비,,bi,Syllable
-사,,sa,Syllable
-샤,sja,sya,Syllable
-서,,seo,Syllable
-셔,,syeo,Syllable
-소,,so,Syllable
-쇼,sjo,syo,Syllable
-수,,su,Syllable
+머,mo,meo,Syllable
+며,mjo,myeo,Syllable
+모,moo,mo,Syllable
+묘,mjoo,myo,Syllable
+무,mu,mu,Syllable
+쥬,"beginning: czu
+middle: dżu",jyu,Syllable
+므,my,meu,Syllable
+미,mi,mi,Syllable
+바,"beginning: pa
+middle: ba",ba,Syllable
+뱌,"beginning: pja
+middle: bja",bya,Syllable
+버,"beginning: po
+middle: bo",beo,Syllable
+벼,"beginning: pjo
+middle: bjo",byeo,Syllable
+보,"beginning: poo
+middle: boo",bo,Syllable
+뵤,"beginning: pjoo
+middle: bjoo",byo,Syllable
+부,"beginning: pu
+middle: bu",bu,Syllable
+뷰,"beginning: pju
+middle: bju",byu,Syllable
+큐,khju,kʰyu,Syllable
+브,"beginning: py
+middle: by",beu,Syllable
+비,"beginning: pi
+middle: bi",bi,Syllable
+사,sa,sa,Syllable
+샤,sia,sya,Syllable
+서,so,seo,Syllable
+셔,sio,syeo,Syllable
+소,soo,so,Syllable
+쇼,sioo,syo,Syllable
+수,su,su,Syllable
 뮤,mju,myu,Syllable
-스,,seu,Syllable
-시,,si,Syllable
-아,,a,Syllable
+스,sy,seu,Syllable
+시,si,si,Syllable
+아,a,a,Syllable
 야,ja,ya,Syllable
-어,,eo,Syllable
-여,,yeo,Syllable
-오,,o,Syllable
-요,jo,yo,Syllable
-우,,u,Syllable
-뉴,njuu,nyu,Syllable
-으,,eu,Syllable
-이,,i,Syllable
-자,,ja,Syllable
-쟈,dzja,jya,Syllable
-저,,jeo,Syllable
-져,,jyeo,Syllable
-조,,jo,Syllable
-죠,dzjo,jyo,Syllable
-주,,ju,Syllable
-퓨,pju,pyu,Syllable
-즈,,jeu,Syllable
-지,,ji,Syllable
-차,,cha,Syllable
-챠,czja,chya,Syllable
-처,,cheo,Syllable
-쳐,,chyeo,Syllable
-초,,cho,Syllable
-쵸,czjo,chyo,Syllable
-추,,chu,Syllable
-류,rju,ryu,Syllable
-츠,,cheu,Syllable
-치,,chi,Syllable
-카,,kʰa,Syllable
-캬,kjaa,kʰya,Syllable
-커,,kʰeo,Syllable
-켜,kjoo,kʰyeo,Syllable
-코,koo,kʰo,Syllable
-쿄,khjo,kʰyo,Syllable
-쿠,kuu,kʰu,Syllable
-슈,sju,syu,Syllable
-크,kyy,kʰeu,Syllable
-키,,kʰi,Syllable
-타,,ta,Syllable
-탸,tja,tya,Syllable
-터,,teo,Syllable
-텨,,tyeo,Syllable
-토,,to,Syllable
-툐,tjo,tyo,Syllable
-투,,tu,Syllable
-튜,tju,tyu,Syllable
-트,,teu,Syllable
-티,,ti,Syllable
-파,,pa,Syllable
-퍄,pja,pya,Syllable
-퍼,,peo,Syllable
-펴,,pyeo,Syllable
-포,,po,Syllable
-표,pjo,pyo,Syllable
-푸,,pu,Syllable
+어,o,eo,Syllable
+여,jo,yeo,Syllable
+오,oo,o,Syllable
+요,joo,yo,Syllable
+우,u,u,Syllable
+뉴,nju,nyu,Syllable
+으,y,eu,Syllable
+이,i,i,Syllable
+자,"beginning: cza
+middle: dża",ja,Syllable
+쟈,"beginning: cza
+middle: dża",jya,Syllable
+저,"beginning: czo
+middle: dżo",jeo,Syllable
+져,"beginning: czo
+middle: dżo",jyeo,Syllable
+조,"beginning: czoo
+middle: dżoo",jo,Syllable
+죠,"beginning: czoo
+middle: dżoo",jyo,Syllable
+주,"beginning: czu
+middle: dżu",ju,Syllable
+퓨,phju,pyu,Syllable
+즈,"beginning: czy
+middle: dży",jeu,Syllable
+지,"beginning: czi
+middle: dżi",ji,Syllable
+차,cia,cha,Syllable
+챠,cia,chya,Syllable
+처,cio,cheo,Syllable
+쳐,cio,chyeo,Syllable
+초,cioo,cho,Syllable
+쵸,cioo,chyo,Syllable
+추,ciu,chu,Syllable
+류,"beginning: lju
+middle: rju",ryu,Syllable
+츠,ćy,cheu,Syllable
+치,ci,chi,Syllable
+카,kha,kʰa,Syllable
+캬,khja,kʰya,Syllable
+커,kho,kʰeo,Syllable
+켜,khjo,kʰyeo,Syllable
+코,khoo,kʰo,Syllable
+쿄,khjoo,kʰyo,Syllable
+쿠,khu,kʰu,Syllable
+슈,siu,syu,Syllable
+크,khy,kʰeu,Syllable
+키,khi,kʰi,Syllable
+타,tha,ta,Syllable
+탸,thja,tya,Syllable
+터,tho,teo,Syllable
+텨,thjo,tyeo,Syllable
+토,thoo,to,Syllable
+툐,thjoo,tyo,Syllable
+투,thu,tu,Syllable
+튜,thju,tyu,Syllable
+트,thy,teu,Syllable
+티,thi,ti,Syllable
+파,pha,pa,Syllable
+퍄,phja,pya,Syllable
+퍼,pho,peo,Syllable
+펴,phjo,pyeo,Syllable
+포,phoo,po,Syllable
+표,phjoo,pyo,Syllable
+푸,phu,pu,Syllable
 ㅠ,ju,yu,Vowel
-프,,peu,Syllable
-피,,pi,Syllable
-하,,ha,Syllable
+프,phy,peu,Syllable
+피,phi,pi,Syllable
+하,ha,ha,Syllable
 햐,hja,hya,Syllable
-허,ha,heo,Syllable
-혀,hja,hyeo,Syllable
+허,ho,heo,Syllable
+혀,hjo,hyeo,Syllable
 호,hoo,ho,Syllable
 효,hjoo,hyo,Syllable
-후,huu,hu,Syllable
+후,hu,hu,Syllable
 유,ju,yu,Syllable
 흐,hy,heu,Syllable
-히,,hi,Syllable
+히,hi,hi,Syllable
