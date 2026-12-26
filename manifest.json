@@ -1,6 +1,6 @@
 {
-  "name": "Hangul Quiz",
-  "short_name": "Hangul Quiz",
+  "name": "한글 Writing",
+  "short_name": "한글 Writing",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
